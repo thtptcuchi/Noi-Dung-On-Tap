@@ -235,15 +235,39 @@
       }
     }
 
-    async function toggleStats() {
-      const card = document.getElementById('statsCard');
-      card.classList.toggle('hidden');
-      if (card.classList.contains('hidden')) return;
+    const STATS_AUTH_KEY = 'tin_hoc_stats_pass';
 
-      document.getElementById('statsSummary').textContent = 'Đang tải dữ liệu thống kê...';
+    async function toggleStats(forcePrompt = false) {
+      const card = document.getElementById('statsCard');
+      const isOpening = card.classList.contains('hidden') || forcePrompt;
+
+      if (!isOpening) {
+        card.classList.add('hidden');
+        return;
+      }
+
+      let pass = sessionStorage.getItem(STATS_AUTH_KEY);
+      if (!pass || forcePrompt) {
+        pass = prompt('Nhập mật khẩu xem thống kê:');
+        if (pass === null) return; // Bấm Hủy
+        pass = pass.trim();
+      }
+
+      card.classList.remove('hidden');
+      document.getElementById('statsSummary').textContent = 'Đang kiểm tra mật khẩu & tải thống kê...';
+
       try {
-        const res = await fetch(`${API_URL}?action=stats`);
+        const res = await fetch(`${API_URL}?action=stats&pass=${encodeURIComponent(pass)}`);
         const data = await res.json();
+
+        if (data.status === 'unauthorized') {
+          sessionStorage.removeItem(STATS_AUTH_KEY);
+          card.classList.add('hidden');
+          alert('Sai mật khẩu thống kê!');
+          return;
+        }
+
+        sessionStorage.setItem(STATS_AUTH_KEY, pass);
         allStudents = data.students || allStudents;
         allLogs = data.logs || [];
         renderStats();
