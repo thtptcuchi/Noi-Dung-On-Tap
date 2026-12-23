@@ -119,15 +119,125 @@
     // 2. DÁN NỘI DUNG ÔN TẬP TỪNG KHỐI VÀO ĐÂY (Hỗ trợ full HTML)
     // =========================================================
     const CONTENT_BY_GRADE = {
-      '3': `
-        <h2>Nội dung ôn tập Tin học – Khối 3</h2>
-        <ul>
-          <li><strong>Chủ đề 1:</strong> Thông tin và máy tính (4 bộ phận cơ bản: màn hình, thân máy, bàn phím, chuột).</li>
-          <li><strong>Chủ đề 2:</strong> Tư thế ngồi đúng khi sử dụng máy tính và cách cầm chuột.</li>
-          <li><strong>Chủ đề 3:</strong> Các hàng phím trên bàn phím (hàng phím cơ sở: A S D F - J K L ;).</li>
-        </ul>
-        <p><em>Gợi ý: Bạn có thể dán thêm hình ảnh, bảng biểu hoặc câu hỏi trắc nghiệm trực tiếp vào đây.</em></p>
-      `,
+     '3': `
+  <h2>PHẦN 1: LÝ THUYẾT TRỌNG TÂM (CÁC BÀI 1, 2, 3, 4, 5, 6, 9)</h2>
+
+  <h3>Bài 1: Thông tin và quyết định</h3>
+  <ul>
+    <li><strong>Thông tin và quyết định:</strong> Thông tin là những gì con người thu nhận được từ thế giới xung quanh. Từ thông tin thu nhận được, sau khi suy nghĩ, con người sẽ đưa ra quyết định hành động.</li>
+    <li><strong>Ba dạng thông tin thường gặp:</strong>
+      <ul>
+        <li><strong>Dạng chữ:</strong> Văn bản, số, kí hiệu (ví dụ: dòng chữ trên biển trường, sách vở).</li>
+        <li><strong>Dạng hình ảnh:</strong> Bức tranh, hình vẽ minh họa, biển báo giao thông.</li>
+        <li><strong>Dạng âm thanh:</strong> Tiếng chuông báo thức, tiếng trống trường, lời giảng bài.</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h3>Bài 2: Xử lý thông tin</h3>
+  <ul>
+    <li><strong>Quy trình xử lý thông tin ở con người:</strong> Diễn ra theo thứ tự Thu nhận thông tin → Xử lý thông tin → Quyết định.</li>
+    <li><strong>Bộ phận xử lý:</strong> Bộ não của con người làm nhiệm vụ tiếp nhận thông tin, xử lý thông tin và đưa ra quyết định.</li>
+    <li><strong>Xử lý thông tin ở máy móc:</strong> Nhiều thiết bị điện tử (như bếp từ, ti vi, điều hòa, máy giặt) cũng có khả năng tiếp nhận thông tin điều khiển để xử lý và hoạt động.</li>
+  </ul>
+
+  <h3>Bài 3: Máy tính và em</h3>
+  <ul>
+    <li><strong>4 bộ phận cơ bản của máy tính để bàn:</strong>
+      <ul>
+        <li><strong>Thân máy:</strong> Chứa bộ xử lý (được coi như "bộ não" điều khiển mọi hoạt động của máy tính).</li>
+        <li><strong>Màn hình:</strong> Hiển thị kết quả làm việc của máy tính.</li>
+        <li><strong>Bàn phím:</strong> Dùng để nhập thông tin và gửi tín hiệu vào máy tính.</li>
+        <li><strong>Chuột:</strong> Giúp điều khiển máy tính thuận tiện hơn.</li>
+      </ul>
+    </li>
+    <li><strong>Máy tính thông dụng khác:</strong> Máy tính xách tay (có vùng cảm ứng chuột, bàn phím và màn hình gắn chung trên thân máy), máy tính bảng và điện thoại thông minh (dùng màn hình cảm ứng).</li>
+    <li><strong>An toàn về điện:</strong> Không tự ý đụng vào dây điện, ổ cắm; không lau máy tính bằng khăn ướt; thông báo ngay cho người lớn khi phát hiện sự cố.</li>
+  </ul>
+
+  <h3>Bài 4: Làm việc với máy tính</h3>
+  <ul>
+    <li><strong>Tư thế ngồi đúng:</strong> Ngồi thẳng lưng, vai thả lỏng, hai chân đặt trên mặt sàn; mắt hướng ngang tầm và cách màn hình khoảng 50 – 80 cm. Ngồi đúng giúp tránh bệnh vẹo cột sống và cận thị. Thư giãn sau mỗi 30 phút sử dụng.</li>
+    <li><strong>Các thao tác cơ bản với chuột:</strong>
+      <ul>
+        <li><strong>Di chuyển chuột:</strong> Thay đổi vị trí chuột trên mặt bàn.</li>
+        <li><strong>Nháy chuột:</strong> Nhấn nút trái chuột một lần.</li>
+        <li><strong>Nháy nút phải chuột:</strong> Nhấn nút phải chuột một lần.</li>
+        <li><strong>Nháy đúp chuột:</strong> Nhấn nút trái chuột nhanh hai lần liên tiếp (dùng để khởi động phần mềm).</li>
+        <li><strong>Kéo thả chuột:</strong> Nhấn giữ nút trái chuột, di chuyển đến vị trí mới rồi thả tay.</li>
+      </ul>
+    </li>
+    <li><strong>Khởi động máy tính:</strong> Nhấn công tắc trên thân máy và bật công tắc màn hình.</li>
+  </ul>
+
+  <h3>Bài 5: Sử dụng bàn phím</h3>
+  <ul>
+    <li><strong>Khu vực chính của bàn phím:</strong> Gồm 5 hàng phím (Hàng phím số, hàng phím trên, hàng phím cơ sở, hàng phím dưới, hàng phím chứa phím dấu cách).</li>
+    <li><strong>Vị trí xuất phát đặt tay trên hàng phím cơ sở:</strong>
+      <ul>
+        <li>Hai ngón trỏ đặt lên hai phím có gờ (F và J).</li>
+        <li>Hai ngón cái đặt trên phím dấu cách (Space).</li>
+        <li>Các ngón còn lại đặt tương ứng trên các phím của hàng phím cơ sở.</li>
+      </ul>
+    </li>
+    <li><strong>Quy tắc gõ:</strong> Mỗi ngón tay chỉ phụ trách các phím quy định; sau khi gõ xong một phím, phải đưa ngón tay trở về vị trí xuất phát trên hàng phím cơ sở.</li>
+  </ul>
+
+  <h3>Bài 6: Khám phá thông tin trên Internet</h3>
+  <ul>
+    <li><strong>Thông tin trên Internet:</strong> Rất phong phú, bao gồm các loại tin tức (thời sự, thể thao) và chương trình giải trí (phim hoạt hình, ca nhạc, danh lam thắng cảnh).</li>
+    <li><strong>Tính chất:</strong> Internet cung cấp nhiều thông tin mới chưa có sẵn trong máy tính.</li>
+    <li><strong>Lưu ý an toàn:</strong> Không phải thông tin nào trên Internet cũng phù hợp với lứa tuổi học sinh; em cần có sự hướng dẫn của cha mẹ hoặc thầy cô khi truy cập.</li>
+  </ul>
+
+  <h3>Bài 9: Thực hành với tệp và thư mục trong máy tính</h3>
+  <ul>
+    <li><strong>Tổ chức thông tin:</strong> Thông tin trong máy tính được lưu trữ và sắp xếp dưới dạng sơ đồ hình cây.
+      <ul>
+        <li><strong>Ổ đĩa:</strong> Là nơi lưu trữ gốc (ví dụ ổ C:, D:).</li>
+        <li><strong>Thư mục:</strong> Có biểu tượng hình kẹp giấy màu vàng, dùng để lưu trữ các tệp và thư mục con.</li>
+        <li><strong>Tệp:</strong> Chứa thông tin cụ thể (văn bản, hình ảnh, âm thanh, video).</li>
+      </ul>
+    </li>
+    <li><strong>Các thao tác chính với thư mục:</strong>
+      <ul>
+        <li><strong>Tạo thư mục mới:</strong> Vào dải lệnh Home → Chọn New folder.</li>
+        <li><strong>Đổi tên thư mục:</strong> Chọn thư mục → Chọn lệnh Rename → Gõ tên mới → Nhấn Enter.</li>
+        <li><strong>Xóa thư mục:</strong> Chọn thư mục → Chọn lệnh Delete (hoặc nhấn phím Delete trên bàn phím).</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h2>PHẦN 2: BÀI TẬP THỰC HÀNH</h2>
+
+  <h3>📌 Bài thực hành 1: Truy cập Website khám phá thông tin</h3>
+  <p><strong>Yêu cầu:</strong> Học sinh khởi động trình duyệt web và truy cập một trang web giải trí/học tập an toàn theo hướng dẫn của giáo viên (ví dụ: xem video hoạt hình giáo dục hoặc đọc tin tức thiếu nhi).</p>
+  <ol>
+    <li>Nháy đúp chuột vào biểu tượng trình duyệt web (Google Chrome hoặc Microsoft Edge) trên màn hình nền.</li>
+    <li>Di chuyển chuột lên thanh địa chỉ của trình duyệt.</li>
+    <li>Gõ địa chỉ trang web được yêu cầu và nhấn phím Enter trên bàn phím.</li>
+    <li>Sử dụng chuột để cuộn trang và nháy chuột chọn nội dung phù hợp với lứa tuổi để quan sát.</li>
+  </ol>
+
+  <h3>📌 Bài thực hành 2: Tạo thư mục theo sơ đồ cây</h3>
+  <p><strong>Yêu cầu:</strong> Tạo cây thư mục quản lý học tập trên ổ đĩa D: theo đúng cấu trúc sau:</p>
+  <pre style="background:#f8fafc;padding:12px;border-radius:8px;border:1px solid #e2e8f0;overflow-x:auto;">Ổ đĩa D:
+└── HOC TAP
+    ├── MON TIN HOC
+    └── MON TOAN</pre>
+  <ol>
+    <li><strong>Mở ổ đĩa D::</strong> Nháy đúp chuột vào biểu tượng This PC trên màn hình nền → Nháy đúp chuột mở Ổ đĩa (D:).</li>
+    <li><strong>Tạo thư mục HOC TAP:</strong> Trong dải lệnh Home, chọn New folder → Gõ tên HOC TAP → Nhấn phím Enter.</li>
+    <li><strong>Tạo các thư mục con cấp 1:</strong>
+      <ul>
+        <li>Nháy đúp chuột mở thư mục HOC TAP.</li>
+        <li>Chọn New folder → Gõ tên MON TIN HOC → Nhấn Enter.</li>
+        <li>Chọn New folder → Gõ tên MON TOAN → Nhấn Enter.</li>
+      </ul>
+    </li>
+    <li><strong>Thao tác củng cố:</strong> Thực hành Đổi tên thư mục MON TOAN thành Baitap TOAN (chọn thư mục → nháy nút Rename).</li>
+  </ol>
+`,
       '4': `
         <h2>Nội dung ôn tập Tin học – Khối 4</h2>
         <ul>
