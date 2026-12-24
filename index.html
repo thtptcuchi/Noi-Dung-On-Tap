@@ -486,7 +486,7 @@
         allStudents = data.students || [];
 
         const classes = [...new Set(allStudents.map(s => s.className))].sort();
-        classSelect.innerHTML = '<option value="">-- Chọn lớp --</option>';
+        classSelect.innerHTML = '<option value="">-- Chọn khối --</option>';
         classes.forEach(cls => {
           classSelect.innerHTML += `<option value="${cls}">Lớp ${cls}</option>`;
         });
@@ -509,14 +509,14 @@
       const viewBtn = document.getElementById('viewBtn');
 
       if (!cls) {
-        nameSelect.innerHTML = '<option value="">-- Chọn lớp trước --</option>';
+        nameSelect.innerHTML = '<option value="">-- Chọn khối trước --</option>';
         nameSelect.disabled = true;
         viewBtn.disabled = true;
         return;
       }
 
       const filtered = allStudents.filter(s => s.className === cls);
-      nameSelect.innerHTML = '<option value="">-- Chọn họ và tên --</option>';
+      nameSelect.innerHTML = '<option value="">-- Chọn lớp --</option>';
       filtered.forEach(s => {
         nameSelect.innerHTML += `<option value="${s.name}" data-grade="${s.grade}">${s.name}</option>`;
       });
@@ -529,7 +529,7 @@
       const nameSelect = document.getElementById('nameSelect');
       const name = nameSelect.value;
       if (!cls || !name) {
-        alert('Em hãy chọn đầy đủ Lớp và Họ tên nhé!');
+        alert('Em hãy chọn đầy đủ Khối và lớp nhé!');
         return;
       }
 
